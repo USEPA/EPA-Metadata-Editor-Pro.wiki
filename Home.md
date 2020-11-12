@@ -14,10 +14,16 @@ EME for Pro is EPA’s customization of Esri’s ArcGIS Pro metadata editing too
 In addition to the above benefits, this new version of EME provides advantages over previous versions:
 *  Consolidation of records: Only one metadata record required for all distribution methods (web service, data download)
 *  Real-time validation of metadata field entries.
+*  Compiled as an ArcGIS Pro add-in for easy installation.
+*  Integrated Ribbon for centralized access to metadata tools.
 
 ## **EME Pro Technology Details:**
+
+** EME Source Base Code**
+
+* Esri ArcGIS Pro Metadata Toolkit - https://github.com/Esri/arcgis-pro-metadata-toolkit
+* Esri ArcGIS Pro add-ins and SDK - https://github.com/Esri/arcgis-pro-sdk
 
 **EME Installation Prerequisites**
 
 * ArcGIS Pro 2.6 (or higher)
-  
