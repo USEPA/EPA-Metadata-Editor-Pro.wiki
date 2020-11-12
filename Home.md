@@ -19,7 +19,7 @@ In addition to the above benefits, this new version of EME provides advantages o
 
 ## **EME Pro Technology Details:**
 
-** EME Source Base Code**
+**EME Source Base Code**
 
 * Esri ArcGIS Pro Metadata Toolkit - https://github.com/Esri/arcgis-pro-metadata-toolkit
 * Esri ArcGIS Pro add-ins and SDK - https://github.com/Esri/arcgis-pro-sdk
