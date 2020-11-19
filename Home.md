@@ -23,7 +23,3 @@ In addition to the above benefits, this new version of EME provides advantages o
 
 * Esri ArcGIS Pro Metadata Toolkit - https://github.com/Esri/arcgis-pro-metadata-toolkit
 * Esri ArcGIS Pro add-ins and SDK - https://github.com/Esri/arcgis-pro-sdk
-
-**EME Installation Prerequisites**
-
-* ArcGIS Pro 2.6 (or higher)
