@@ -38,26 +38,31 @@ This tool copies ALL keywords present in the metadata to the Tags section. The t
 ### Metadata Tools
 
 **EPA Upgrade FGDC to ArcGIS and Clean**
-This tool should be used to upgrade all legacy FGDC CSDGM records to ArcGIS format.  This tool will help align records with the EPA Metadata Technical Specification, ensure that embedded UUIDs are recognized and legacy elements are removed.
-Clear Metadata
-This tool purges all metadata from the target.
-Import Metadata
-This tool first purges all metadata from the target and then performs a clean import of the source metadata. Note that it does not perform an EPA Upgrade or Cleanup and is intended as a supplement to these processes. This tool supports multi-select for batch operation.
-Clean Export Metadata
-As Esri metadata export tools perform some transformations when exporting, this tool allows the user to export the target metadata to a standalone XML document as-is, without transformations. 
-Clean Up Metadata
-This tool performs several extra cleanup steps including copying legacy UUIDs to the ISO-Compliant element and cleaning up all legacy elements. This tool is recommended for records that have already been upgraded to ArcGIS Metadata. This tool supports multi-select for batch operation.
-Save Template Metadata
-This tool saves a metadata record as a reusable template by excluding those elements which must be unique in every metadata record, such as title, abstract, unique identifier, etc., leaving those elements that are common across many records.
-Edit Element
-This tool accepts an XML XPath expression and a text value to update just a single element. If the element does not exist, it will be added. Please be aware that the source metadata will be changed - make a backup copy if necessary. This tool supports multi-select for batch operation.
-Edit Dates
-This tool extends the Edit Element tool and assists with editing the citation date values in ArcGIS Metadata to ease automated refreshes. This tool supports multi-select for batch operation.
-Export Metadata to ISO
-This tool streamlines exporting ArcGIS metadata to compliant ISO standards. 
-Merge a selected metadata record with a saved template
-Merge tool coming soon…
+Use this tool to upgrade FGDC CSDGM records or clean up ArcGIS format metadata. This tool will check the metadata format and perform a standard FGDC CSDGM-to-ArcGIS upgrade with additional cleanup steps. Cleanup includes copying legacy UUIDs to the ISO-Compliant element and removing all legacy elements. The cleanup process is also compatible with ArcGIS Format records. Metadata is considered upgraded to ArcGIS format if /metadata/mdStanName = ArcGIS Metadata. Users can run this multiple times on records if they are unsure of the format or if legacy elements are present.
 
+**Merge**
+This tool replaces the elements in a metadata record with elements from a saved template record. Elements from the template will overwrite their equivalents in the selected record based on the xpath rules provided in GenericTemplateXpathSettings.xml. The provided template (GenericMetadataTemplate_EMEPro.xml) can be used as a custom Set-To-Default tool. Both files are deployed with the python tool. Caution is urged when using this tool.
+
+**Esri Synchronize**
+This tool uses Esri's Metadata Synchronizer with additional options available only via python. Please refer to Esri's [arpy Metadata module](https://pro.arcgis.com/en/pro-app/arcpy/metadata/metadata-class.htm) for details.          
+
+**Edit Element**
+This tool accepts an XML XPath expression and a text value to update just a single element. If the element does not exist, it will be added. Please be aware that the source metadata will be changed - make a backup copy if necessary. This tool supports multi-select for batch operation.
+
+**Edit Dates**
+This tool extends the Edit Element tool and assists with editing the citation date values in ArcGIS Metadata to ease automated refreshes. This tool supports multi-select for batch operation.
+
+**Clear Metadata**
+This tool purges all metadata from the target.
+
+**Import Metadata**
+This tool first purges all metadata from the target and then performs a clean import of the source metadata. Note that it does not perform an EPA Upgrade or Cleanup and is intended as a supplement to these processes. This tool supports multi-select for batch operation.
+
+**Clean Export Metadata**
+As Esri metadata export tools perform some transformations when exporting, this tool allows the user to export the target metadata to a standalone XML document as-is, without transformations. 
+
+**Export Metadata to ISO**
+This tool streamlines exporting ArcGIS metadata to compliant ISO standards. 
 
 ### EME DB Tools
 **Update Contacts**
