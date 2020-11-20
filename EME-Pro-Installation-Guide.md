@@ -23,17 +23,17 @@ Once installed, you will find the "EPA Metadata Editor Pro" in ArcGIS Pro Settin
 
 The EPA Metadata tools, EMEdb Manager, and edit metadata button have all been incorporated into the ArcGIS Pro ribbon interface. After opening an ArcGIS Pro project, you will find the EME Tools tab at the top level of the ribbon. 
 
-![EME Ribbon](https://user-images.githubusercontent.com/5093530/99740069-110bcb00-2a83-11eb-8a81-f0ffc2d523a1.png)
+![EME Ribbon](https://user-images.githubusercontent.com/9143887/99742883-b0d05580-2a91-11eb-9642-d64d00eaa3d9.png)
 
 Note – Many of the tools require selection of a target object and are not enabled unless a Catalog View is active, and an object is selected. The Catalog View button is provided as the first button of the EME Tools tab. All of the Metadata Tools can be run on multiple datasets by simply selecting, or dragging and dropping multiple datasets into the gp tool parameters.
 
-### Utilities
+### Edit Metadata and Update Thumbnail
+
+**Edit Metadata**
+The metadata editor can be accessed by right-clicking the target object and selecting ‘Edit Metadata’ or by selecting an object and using the ‘Edit’ metadata button.  There will be a long list of sections or pages listed in a table of contents on the left, and each page contains potentially many metadata elements that can be edited. At any time, you may save and exit the editor using the "Save" button or exit without saving using the "Exit" button. Every time you save the document, the metadata Last Update date will automatically be set to the current time.
 
 **Update Thumbnail**
 The update thumbnail tool allows you to update the metadata thumbnail for selected data layers. To run the tool, select one or many objects from the Catalog View, and then click the button. A notification will appear indicating the path to each object that has an updated metadata thumbnail. Note that this tool can only be run on data layers (feature classes, or shapefiles).
-
-**Copy Keywords to Tags**
-This tool copies ALL keywords present in the metadata to the Tags section. The tool does not alter the keywords, and any existing 'tags' will be preserved but not duplicated. Note that 'tags' should be empty when creating compliant metadata, but this utility is useful prior to sharing as a web layer.
 
 ### Metadata Tools
 
@@ -58,6 +58,9 @@ This tool purges all metadata from the target.
 **Import Metadata**
 This tool first purges all metadata from the target and then performs a clean import of the source metadata. Note that it does not perform an EPA Upgrade or Cleanup and is intended as a supplement to these processes. This tool supports multi-select for batch operation.
 
+**Copy Keywords to Tags**
+This tool copies ALL keywords present in the metadata to the Tags section. The tool does not alter the keywords, and any existing 'tags' will be preserved but not duplicated. Note that 'tags' should be empty when creating compliant metadata, but this utility is useful prior to sharing as a web layer.
+
 **Clean Export Metadata**
 As Esri metadata export tools perform some transformations when exporting, this tool allows the user to export the target metadata to a standalone XML document as-is, without transformations. 
 
@@ -79,3 +82,6 @@ This button opens and activates a Catalog Pane
 **Toolbox Path**
 This is a passive button that simply displays the file path to the python toolbox referenced by the EME Tools.
 
+## Getting Started with EME Pro
+
+Start Here **
