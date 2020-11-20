@@ -13,6 +13,9 @@ EME Pro is compiled as an ArcGIS Pro add-in, please refer to [Esri Help](https:/
 
 *Install Security Notices:* Your security and firewall software may filter or flag this add-in as not being digitally signed. While EPA knows this package comes from a trusted source, it was deemed judicious to conduct additional testing. This install package was scanned for risks using Microsoft Defender and Malwarebytes on November 19, 2020. No risks were identified.  
 
+* You can verify that the Add-In was installed, and manage your Add-Ins through ArcGIS Pro's Add-In Manager:
+![Add-In Manager](https://user-images.githubusercontent.com/5093530/99818559-3a6c3b80-2b03-11eb-86b5-f2a70903fb05.png)
+
 ## Installed Components
 
 Once installed, you will find the "EPA Metadata Editor Pro" in ArcGIS Pro Settings >> Options >> Metadata. Verify that this is the selected Metadata style.  This should be verified/changed prior to editing any metadata.
