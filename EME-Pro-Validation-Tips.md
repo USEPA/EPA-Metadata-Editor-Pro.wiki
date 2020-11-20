@@ -1,6 +1,9 @@
 # Reaching Validation
 Here are some general tips we've found in working to get an upgraded FGDC CSDGM document to validate. You may not encounter all of these, and we are working on addressing some of them in an automated way, but you're likely to encounter some of them. We expect this guidance to evolve as the tool improves. Links to all elements that are part of the EPA Metadata Technical Specification are embedded in the EME Pro interface.
 
+### Validation hints
+In EME Pro validation hints are provided as additional messages for most validation errors that occur in nested components to help you find where the error is occurring. The syntax used is a translation of the Xpath statement used to generate the validation error. Each "   > validation hint > " message corresponds to the more generic validation error message above it. For a given validation error, both the generic validation message, and validation hint message will be removed upon resolving the underlying validation error. 
+
 ## Item Description
 * If you imported or upgraded your metadata record you may see a validation error if there are "Tags" included on this page. Using this one bin for all tags is problematic for validation, please use the Topics and Keywords page instead so that the tags/keywords may be assigned an appropriate thesaurus citation. You may not edit the tags in this field or insert new tags here, but you may select and cut and paste any straggler tags before deleting. Just prior to publishing/sharing as a web layer, the Copy Tags to Keywords tool can be used to repopulate the "Tags" with all specified keywords.
 
