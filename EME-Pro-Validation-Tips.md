@@ -1,1 +1,2 @@
-add validation tips
+# Reaching Validation
+Here are some general tips we've found in working to get an upgraded FGDC CSDGM document to validate. You may not encounter all of these, and we are working on addressing some of them in an automated way, but you're likely to encounter some of them. We expect this guidance to evolve as the tool improves. Links to all elements that are part of the EPA Metadata Technical Specification are embedded in the EME Pro interface.
