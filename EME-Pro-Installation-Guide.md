@@ -84,4 +84,11 @@ This is a passive button that simply displays the file path to the python toolbo
 
 ## Getting Started with EME Pro
 
-Start Here **
+### Upgrading Legacy Documents
+A logical first step in working with EME Pro is to upgrade any existing metadata documents you wish to edit. Please use the "EPA Upgrade FGDC to ArcGIS" tool that should be found in EME Tools Ribbon. This tool is necessary because the standard Esri upgrade process fails to incorporate embedded UUIDs (even though they use Esri tags) and leaves many legacy FGDC elements in the document that aren't visible in the editor and thus aren't being maintained. New in EME Pro - it also correctly upgrades keyword sections. It will produce a standalone metadata document that we recommend you review thoroughly before you replace your old metadata document. This tool may be run in batch mode, upgrading a whole bunch of documents at once.
+
+### Editing Metadata
+In ArcGIS Pro, select an item within a Catalog Pane. There the easiest way to open the metadata editor dialog is to click the "Edit Metadata" button in the EME Tools Ribbon, however you can also right-click the element and select 'Edit Metadata'. If the EME Pro is properly installed and the Stylesheet set to EPA Metadata Editor Pro, you will see an EPA logo displayed prominently at the top of the editing window. There will be a long list of sections or pages listed in a table of contents on the left, and each page contains potentially many metadata elements that can be edited. At any time you may save and exit the editor using the "Save" button, or exit without saving using the "Exit" button. Every time you save the document, the metadata Last Update Date will automatically be set to the current time.
+
+#### Optional Elements
+ArcGIS Metadata includes all of the rich complexity of ISO 19115, so there are very many elements you can potentially include in your document, however, the vast majority of them are optional. Please feel free to explore these elements and provide as much information as you feel is appropriate for your end users. ArcGIS Pro includes some basic information about every element, but you may wish to use an online resource such as NOAA's ISO 19115 wiki for more guidance.
