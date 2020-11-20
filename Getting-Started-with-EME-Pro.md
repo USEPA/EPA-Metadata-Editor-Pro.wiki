@@ -1,4 +1,5 @@
-### Before using EME Pro, you must ensure that "EPA Metadata Editor Pro" is selected as your metadata style (ArcGIS Pro Settings >> Options >> Metadata) see [install guide](https://github.com/USEPA/EPA-Metadata-Editor-Pro/wiki/EME-Pro-Installation-Guide)
+### Before using EME Pro, you must ensure that "EPA Metadata Editor Pro" is selected as your metadata style (ArcGIS Pro Settings >> Options >> Metadata) 
+ - See [install guide](https://github.com/USEPA/EPA-Metadata-Editor-Pro/wiki/EME-Pro-Installation-Guide)
 ## The EME Tools Ribbon
 
 The EPA Metadata tools, EMEdb Manager, and edit metadata button have all been incorporated into the ArcGIS Pro ribbon interface. After opening an ArcGIS Pro project, you will find the EME Tools tab at the top level of the ribbon. 
