@@ -9,4 +9,6 @@
 
 [Getting Started with EME Pro](https://github.com/USEPA/EPA-Metadata-Editor-Pro/wiki/Getting-Started-with-EME-Pro)
 
+[EME Pro Training Slides (PDF)](https://edg.epa.gov/EPADataCommons/public/OEI/EMEPROFILES/EMEProTraining.pdf)
+
 [Validation Tips](https://github.com/USEPA/EPA-Metadata-Editor-Pro/wiki/Validation-Tips)
